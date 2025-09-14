@@ -1,0 +1,30 @@
+{
+  "profiles": {
+    "Client": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "applicationUrl": "http://localhost:63566/",
+      "environmentVariables": {
+        "ApplicationDbConnection": "Server=localhost;Initial Catalog=ASPNETDb;Integrated Security=True;Max Pool Size=100;Encrypt=false",
+        "ClientQueueUrl": "https://sqs.eu-north-1.amazonaws.com/638735673170/ClientQueue.fifo",
+        "ServerQueueUrl": "https://sqs.eu-north-1.amazonaws.com/638735673170/ServerQueue.fifo",
+        "Region": "eu-north-1"
+      }
+    },
+    "IIS Express": {
+      "commandName": "IISExpress",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    }
+  },
+  "iisSettings": {
+    "windowsAuthentication": false,
+    "anonymousAuthentication": true,
+    "iisExpress": {
+      "applicationUrl": "http://localhost:63566/",
+      "sslPort": 0
+    }
+  }
+}

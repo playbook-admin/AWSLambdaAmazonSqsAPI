@@ -1,0 +1,7 @@
+{
+  "AllowOrigins": ["*"],
+  "AllowMethods": ["*"],
+  "AllowHeaders": ["*"],
+  "MaxAge": 86400,
+  "AllowCredentials": false
+}
